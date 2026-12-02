@@ -1,0 +1,7 @@
+[package]
+name = "rfd-shim"
+version = "0.15.99"
+edition = "2021"
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+rfd_real = { package = "rfd", version = "0.15" }
